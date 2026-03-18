@@ -1,0 +1,17 @@
+{
+  "name": "dependency-health-manager",
+  "version": "1.0.0",
+  "description": "智能依赖健康管家 - 多语言依赖分析、安全漏洞检测、智能升级建议、依赖瘦身、跨项目统一管理，让你的项目依赖永远健康",
+  "author": "Your Name",
+  "keywords": ["依赖管理", "安全漏洞", "版本升级", "package.json", "requirements.txt", "依赖分析"],
+  "main": "main.py",
+  "dependencies": {
+    "python": ">=3.8"
+  },
+  "config": {
+    "supported_languages": ["python", "javascript", "java", "go"],
+    "check_security": true,
+    "auto_fix": false,
+    "health_threshold": 70
+  }
+}
